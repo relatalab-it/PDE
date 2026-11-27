@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sotto casa · Metodologia</title>
+<meta name="description" content="Come la demo Sotto casa attribuisce i giudizi, da quali fonti e con quali verifiche.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%233b2f8f' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%233b2f8f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+:root { --bg: #f1f3f2; --surface: #fff; --sunk: #e6eae8; --fg: #17201c; --muted: #56625d; --line: #d3dad6; --accent: #3b2f8f; --ok: #1f7a1f; --warn: #a65500; --ko: #b42318;
+  --display: "Barlow Condensed", "Arial Narrow", sans-serif; --body: "Source Sans 3", system-ui, sans-serif; color-scheme: light; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #111513; --surface: #1a1f1d; --sunk: #232a27; --fg: #e7ece9; --muted: #a3afa9; --line: #2e3733; --accent: #b3a8f5; --ok: #6cc46c; --warn: #f0a254; --ko: #ff8a7a; color-scheme: dark; } }
+:root[data-theme="dark"] { --bg: #111513; --surface: #1a1f1d; --sunk: #232a27; --fg: #e7ece9; --muted: #a3afa9; --line: #2e3733; --accent: #b3a8f5; --ok: #6cc46c; --warn: #f0a254; --ko: #ff8a7a; color-scheme: dark; }
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); }
+body { color: var(--fg); font: 400 17px/1.55 var(--body); -webkit-text-size-adjust: 100%; }
+a { color: var(--accent); overflow-wrap: anywhere; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 16px 16px 48px; }
+.brand { font: 700 15px/1.2 var(--body); letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin: 8px 0 0; }
+.brand b { color: var(--fg); }
+h1 { font: 700 clamp(34px, 8vw, 48px)/1.02 var(--display); margin: 18px 0 10px; }
+h2 { font: 700 28px/1.1 var(--display); margin: 36px 0 8px; scroll-margin-top: 16px; }
+h3 { font: 700 20px/1.2 var(--body); margin: 22px 0 6px; }
+.lede { font-size: 19px; color: var(--muted); }
+.toc { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; }
+.toc ol { margin: 6px 0 0; padding-left: 22px; }
+.toc li { padding: 3px 0; }
+.box { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin: 12px 0; }
+.box.warn { border-left: 4px solid var(--warn); }
+.tbl { overflow-x: auto; margin: 10px 0; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 16px; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { background: var(--sunk); font-weight: 700; }
+td.n { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.ok { color: var(--ok); font-weight: 700; } .ko { color: var(--ko); font-weight: 700; } .warn { color: var(--warn); font-weight: 700; }
+blockquote { margin: 6px 0; padding: 4px 12px; border-left: 3px solid var(--line); color: var(--muted); font-style: italic; }
+.ref { padding: 10px 0; border-top: 1px solid var(--line); }
+.ref:first-child { border-top: 0; }
+.ref p { margin: 3px 0; font-size: 16px; }
+.small { font-size: 15px; color: var(--muted); }
+.back { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+</style>
+</head>
+<body>
+<style>/* spazio per la freccia di ritorno a PDE */ .side { padding-top: 68px !important; }</style>
+<a href="../../" class="pde-back" aria-label="Torna a PDE" title="Torna a PDE" style="position:fixed;top:20px;left:20px;z-index:1000;display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.94);color:#1a3a5c;border:1px solid rgba(0,0,0,.18);box-shadow:0 1px 4px rgba(0,0,0,.25);font:600 20px/1 system-ui,sans-serif;text-decoration:none">&larr;</a>
+<div class="wrap">
+<p class="brand">Planet Intelligence · <b>Sotto casa</b></p>
+<a class="back" href="./">← Torna alla ricerca</a>
+<h1>Metodologia</h1>
+<p class="lede">Come diamo i giudizi, da dove vengono i dati, come li abbiamo verificati e cosa non sappiamo.</p>
+
+<nav class="toc" aria-label="Indice"><b>Indice</b><ol>
+  <li><a href="#principi">Tre regole per i giudizi</a></li>
+  <li><a href="#aria">Aria</a></li>
+  <li><a href="#verde">Verde</a></li>
+  <li><a href="#caldo">Caldo</a></li>
+  <li><a href="#descrittive">Acqua, Muoversi, Suolo</a></li>
+  <li><a href="#calcolo">Come calcoliamo: celle di 100 m</a></li>
+  <li><a href="#controlli">Controlli</a></li>
+  <li><a href="#privacy">Indirizzi e privacy</a></li>
+  <li><a href="#limiti">Limiti noti</a></li>
+  <li><a href="#fonti">Fonti e licenze</a></li>
+</ol></nav>
+
+<h2 id="principi">1. Tre regole per i giudizi</h2>
+<ol>
+  <li><b>Un giudizio solo con una soglia pubblicata da altri.</b> Una scheda dà un giudizio solo se esiste una soglia di legge, sanitaria o scientifica pubblicata. Il giudizio nomina la soglia («oltre il limite di legge»), non usa parole come «critico» o «buono» inventate da noi.</li>
+  <li><b>Senza soglia, solo un confronto con Milano.</b> Dove una soglia non esiste (per esempio la temperatura del suolo) diciamo solo come sta la zona rispetto al resto della città.</li>
+  <li><b>Alcune schede descrivono e basta.</b> Acqua, Muoversi e Suolo danno distanze e fatti, senza giudizio.</li>
+</ol>
+<p>Le soglie non sono scritte nella pagina: stanno nel file <a href="soglie.json">soglie.json</a>, con il riferimento a ogni documento. Questa pagina le legge da lì.</p>
+
+<h2 id="aria">2. Aria</h2>
+<h3>Che cosa mostriamo</h3>
+<p>Per biossido di azoto (NO₂), PM2,5 e PM10 mostriamo la concentrazione media annua stimata nel 2023 e, per confronto, nel 2017. Il dato è una fascia (per esempio 30–40 µg/m³), perché il Comune pubblica le mappe del modello in fasce.</p>
+<h3>Le tre soglie</h3>
+<div class="tbl"><table id="t-soglie"><thead><tr><th>Inquinante</th><th>OMS (salute)</th><th>UE dal 2030</th><th>Legge oggi</th></tr></thead><tbody></tbody></table></div>
+<p class="small">Valori in µg/m³, media annua. Le fonti e le pagine esatte sono in <a href="#fonti">Fonti e licenze</a>.</p>
+<h3>La regola</h3>
+<p id="regola-aria"></p>
+<div class="tbl"><table id="t-livelli"><thead><tr><th>Etichetta nella scheda</th><th>Significato</th></tr></thead><tbody></tbody></table></div>
+<div class="box" id="nota-legge"></div>
+<h3>Confronto con le centraline</h3>
+<p>Il modello stima l'inquinamento in ogni punto della città; le centraline di ARPA Lombardia lo misurano in pochi punti. Per ogni centralina di Milano abbiamo controllato se la media annua misurata cade nella fascia che il modello dà per la cella di 100 m dove si trova la centralina.</p>
+<p id="sintesi-arpa"></p>
+<div class="tbl"><table id="t-arpa"><thead><tr><th>Centralina</th><th>Inquinante</th><th>Anno</th><th>Misurata</th><th>Fascia del modello</th><th>Esito</th></tr></thead><tbody></tbody></table></div>
+<p class="small">Medie annue calcolate da noi sui soli dati validati da ARPA (stato «VA»); arrotondate, coincidono con il bilancio 2023 di ARPA Lombardia. Ogni media si può ricalcolare con la richiesta indicata nel file <a href="verifiche.json">verifiche.json</a>.</p>
+
+<h2 id="verde">3. Verde</h2>
+<p id="regola-verde"></p>
+<ul>
+  <li><b>30% di chioma.</b> Quota di suolo coperta dalla chioma degli alberi in un cerchio di 300 m attorno al centro della cella, dalla mappa della copertura arborea 2023. L'articolo che propone la regola chiede il 30% «a livello di quartiere» e non dice quale raggio usare: il raggio di 300 m è una nostra scelta, uguale alla distanza del terzo obiettivo.</li>
+  <li><b>Parco entro 300 m.</b> Distanza in linea d'aria dal bordo del parco, giardino o bosco più vicino (uso del suolo DUSAF 2024, classi <span id="classi-verde"></span>), considerando insieme le aree confinanti e tenendo solo quelle di almeno 0,5 ettari. Le aree così ottenute a Milano e dintorni sono <span id="n-verde"></span>. L'OMS Europa indica «almeno 0,5–1 ettaro»: usiamo il valore più basso, l'articolo sulla regola 3-30-300 cita 1 ettaro.</li>
+  <li><b>Alberi censiti.</b> Numero di alberi del censimento del verde comunale entro 300 m. Il censimento conta solo gli alberi pubblici, non quelli nei cortili privati. È un dato in più, non entra nel giudizio.</li>
+</ul>
+<div class="box warn"><b>Quanto è solida la regola.</b> La 3-30-300 è una regola pratica proposta dalla ricerca, non una norma. Gli studi che la misurano trovano associazioni con la salute (per esempio meno sovrappeso, più attività fisica), ma una revisione sistematica del 2026 conclude che le prove sono soprattutto osservazionali e che di solito non si può parlare di causa ed effetto. Per questo la scheda dice solo quanti obiettivi sono raggiunti, senza un giudizio complessivo.</div>
+
+<h2 id="caldo">4. Caldo</h2>
+<p id="regola-caldo"></p>
+<p>Il dato è la mappa della temperatura media della superficie del suolo pubblicata dal Comune di Milano nel 2017, in 6 fasce. I metadati non indicano il periodo di misura, la stagione né il sensore. Mostriamo la fascia della zona e quante zone di Milano (celle di 100 m) sono in una fascia più fresca, nella stessa o in una più calda. Una zona è «tra le più calde» se meno del 20% delle zone di Milano è più calda, «tra le più fresche» se meno del 20% è più fresca.</p>
+<p>Esistono dati più recenti (temperatura di picco 2019–2023 e rischio caldo del Piano Aria e Clima), ma il Comune li pubblica solo come immagini a scala di colore continua, da cui non si ricavano valori affidabili. Li useremo quando saranno disponibili come numeri.</p>
+
+<h2 id="descrittive">5. Acqua, Muoversi, Suolo</h2>
+<ul>
+  <li><b>Acqua.</b> Distanza in linea d'aria dalla fontanella e dalla casa dell'acqua più vicine. Il tempo a piedi è una stima: 80 metri al minuto su un percorso del 30% più lungo della linea d'aria.</li>
+  <li><b>Muoversi.</b> Distanza dalla fermata della metropolitana e dalla stazione ferroviaria più vicine (dal punto esatto) e dalla pista ciclabile più vicina (dal centro della cella). Zona 30, area pedonale, ZTL, Area B e Area C: la cella ci rientra se almeno metà della sua superficie ci rientra.</li>
+  <li><b>Suolo.</b> Uso del suolo più esteso nella cella nel 1954 e nel 2024, in sei gruppi (costruito; cantieri, cave e discariche; verde urbano; agricolo; boschi e naturale; acque). Periodo in cui è stata costruita la parte più estesa del costruito di oggi, dalla demo <a href="../milano-evoluzione/">Milano dall'alto 1954 → 2024</a>. Quota di suolo consumato secondo la carta ISPRA a 10 m.</li>
+</ul>
+
+<h2 id="calcolo">6. Come calcoliamo: celle di 100 m</h2>
+<p>Dividiamo il territorio in celle di 100 × 100 m (sistema di coordinate UTM 32N, EPSG:32632): <span id="n-celle"></span> celle cadono nel Comune di Milano. Per ogni cella abbiamo calcolato in anticipo tutti gli indicatori, partendo dagli stessi dati della demo <a href="../planet-intelligence/">Planet Intelligence</a>, scaricati il <span id="data-scarico"></span>. Quando cerchi un indirizzo, la pagina trova la cella che lo contiene e legge i valori.</p>
+<ul>
+  <li>Per le mappe a fasce (aria, temperatura, uso del suolo) prendiamo la fascia più estesa nella cella.</li>
+  <li>Per le quote (chioma, suolo consumato, Zone 30) prendiamo la percentuale della cella.</li>
+  <li>Le distanze da fontanelle, case dell'acqua, metropolitana e stazioni si calcolano dal punto esatto, non dalla cella.</li>
+</ul>
+<p>Per questo i dati descrivono la zona intorno all'indirizzo, non il singolo edificio. Il programma che costruisce le celle è riproducibile e si rilancia quando si aggiornano i dati.</p>
+
+<h2 id="controlli">7. Controlli</h2>
+<ul id="l-controlli"></ul>
+<div class="box warn"><b>Revisione esterna.</b> Questa metodologia non è ancora stata rivista da esperti esterni (per esempio AMAT, ARPA o ricercatori sul verde urbano). Le soglie e i riferimenti sono stati verificati sui testi originali; le scelte di calcolo (raggio di 300 m per la chioma, 0,5 ettari, celle di 100 m) sono nostre e sono dichiarate qui.</div>
+
+<h2 id="privacy">8. Indirizzi e privacy</h2>
+<p>Per trasformare l'indirizzo in coordinate, la pagina lo invia a <a href="https://photon.komoot.io/">Photon</a> (komoot, dati OpenStreetMap) e, solo se Photon non risponde o non trova nulla, a <a href="https://nominatim.org/">Nominatim</a> (OpenStreetMap). Noi non riceviamo e non conserviamo l'indirizzo: la pagina non ha un server, non usa cookie né statistiche. Il link da condividere contiene solo una coordinata arrotondata a circa 100 m, non l'indirizzo. Se usi «la mia posizione», la posizione resta nel tuo browser.</p>
+
+<h2 id="limiti">9. Limiti noti</h2>
+<ul>
+  <li>L'aria è una stima di modello, non una misura sotto casa; il confronto con le centraline è nella sezione <a href="#aria">Aria</a>.</li>
+  <li>Il nome e la risoluzione del modello AMAT non sono pubblicati; dalle immagini le celle risultano di circa 25 m.</li>
+  <li>Dati di anni diversi: aria 2023, chioma 2023, uso del suolo 2024, temperatura del suolo pubblicata nel 2017.</li>
+  <li>Le distanze sono in linea d'aria. Non sappiamo se un parco è aperto al pubblico.</li>
+  <li>Per diversi dati del Comune la licenza non è dichiarata nel servizio da cui li scarichiamo (vedi la tabella delle fonti).</li>
+  <li>Area B e Area C sono nel livello «aree pedonali e ZTL» del Comune; due classi dello stesso livello (DA e DT) non hanno una descrizione e non le usiamo.</li>
+  <li>Le celle al confine del Comune possono essere attribuite a Milano o no con un margine di circa 50 m.</li>
+</ul>
+
+<h2 id="fonti">10. Fonti e licenze</h2>
+<div id="l-fonti" class="box"></div>
+<p class="small">Pagina generata dai file <a href="soglie.json">soglie.json</a>, <a href="griglia.json">griglia.json</a> e <a href="verifiche.json">verifiche.json</a>. Aggiornata il <span id="agg"></span>.</p>
+<p><a class="back" href="./">← Torna alla ricerca</a></p>
+</div>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const fmt = (n, d = 0) => Number(n).toLocaleString('it-IT', { maximumFractionDigits: d, minimumFractionDigits: d });
+const fascia = l => (l || '').replace(/ (OMS|Nuova direttiva EU|Direttiva EU vigente)$/i, '').replace(/\./g, ',').replace(' - ', '–') + ' µg/m³';
+const data = s => s ? s.split('-').reverse().join('/') : '';
+Promise.all(['soglie.json', 'griglia.json', 'verifiche.json'].map(f => fetch(f).then(r => r.json()))).then(([S, G, V]) => {
+  const A = S.aria, R = S.riferimenti;
+  $('t-soglie').tBodies[0].innerHTML = A.inquinanti.map(i => `<tr><td>${esc(i.nome)} (${esc(i.sigla)})</td><td class="n">${i.soglie.oms}</td><td class="n">${i.soglie.ue2030}</td><td class="n">${i.soglie.legge}</td></tr>`).join('');
+  $('regola-aria').textContent = A.regola;
+  $('t-livelli').tBodies[0].innerHTML = A.livelli.map(l => `<tr><td><b>${esc(l.breve)}</b></td><td>Il valore ${esc(l.frase)}.</td></tr>`).join('');
+  $('nota-legge').innerHTML = `<b>Quale legge.</b> Il limite «di legge» è quello del ${esc(R.dlgs_155_2010.breve)}, Allegato XI, in vigore oggi in Italia: lo abbiamo verificato su Normattiva il 27/11/2026. ${esc(R.dlgs_155_2010.nota)} ${esc(R.ue_2024_2881.nota)} I limiti UE del 2030 possono essere prorogati per alcune zone (art. 18 della direttiva).`;
+  const C = V.centraline, dentro = C.filter(c => c.esito === 'dentro').length;
+  const fuori = C.filter(c => c.esito !== 'dentro');
+  $('sintesi-arpa').innerHTML = `Su ${C.length} confronti, in <b>${dentro}</b> la media misurata cade nella fascia del modello. Negli altri ${fuori.length} la misura è fuori dalla fascia: ${fuori.map(c => `${esc(c.stazione.replace('Milano ', ''))} ${esc(c.inquinante)} ${c.anno} (misurata ${fmt(c.misurata, 1)}, fascia del modello ${esc(fascia(c.classe_modello))})`).join('; ')}. In particolare per il PM2,5 il modello tende a dare valori più alti delle centraline. Il confronto riguarda solo 5 punti della città e non valida il modello strada per strada.`;
+  $('t-arpa').tBodies[0].innerHTML = C.map(c => `<tr><td>${esc(c.stazione.replace('Milano ', ''))}</td><td>${esc(c.inquinante)}</td><td>${c.anno}</td><td class="n">${fmt(c.misurata, 1)}</td><td>${esc(fascia(c.classe_modello))}</td><td class="${c.esito === 'dentro' ? 'ok' : 'warn'}">${c.esito === 'dentro' ? 'nella fascia' : c.esito === 'sotto' ? 'sotto la fascia' : 'sopra la fascia'}</td></tr>`).join('');
+  $('regola-verde').textContent = S.verde.regola;
+  $('classi-verde').textContent = V.aree_verdi.classi_dusaf.map(s => s.split(' - ')[0]).join(', ');
+  $('n-verde').textContent = fmt(V.aree_verdi.min_0_5ha);
+  $('regola-caldo').textContent = S.caldo.regola;
+  $('n-celle').textContent = fmt(G.celle_comune);
+  $('data-scarico').textContent = V.data_scarico_strati.map(data).join(', ');
+  const pne = Object.values(V.pixel_non_esatti), sup = V.superficie_comune_ha;
+  $('l-controlli').innerHTML = [
+    `<b>Lettura delle mappe dell'aria.</b> Ogni pixel delle mappe AMAT è stato ricondotto alla sua fascia confrontando il colore con la legenda ufficiale del servizio: pixel il cui colore non coincide esattamente con una voce di legenda: ${fmt(Math.max(...pne) * 100, 2)}%.`,
+    `<b>Superficie del Comune.</b> Le celle attribuite a Milano coprono ${fmt(sup.griglia)} ettari, contro ${fmt(sup.milano_evoluzione, 1)} ettari dei confini dei NIL usati da Milano dall'alto (differenza ${fmt(Math.abs(sup.griglia - sup.milano_evoluzione) / sup.milano_evoluzione * 100, 1)}%).`,
+    `<b>Centraline ARPA.</b> ${dentro} confronti su ${C.length} nella fascia del modello (sezione <a href="#aria">Aria</a>).`,
+    `<b>Distribuzioni.</b> A ogni ricalcolo il programma stampa la quota di celle in ogni fascia e le mediane di Milano: una distribuzione anomala (per esempio tutta Milano oltre un limite) segnala un errore di lettura dei dati.`,
+    `<b>Fonti e soglie.</b> Ogni soglia è stata verificata sul testo originale (documento, tabella o articolo, pagina): vedi sotto.`,
+  ].map(x => `<li>${x}</li>`).join('');
+  const ordine = ['oms_aqg_2021', 'ue_2024_2881', 'dlgs_155_2010', 'amat_modello', 'arpa', 'konijnendijk_3_30_300', 'oms_europa_verde_2016'];
+  const ids = [...ordine, ...Object.keys(R).filter(k => !ordine.includes(k))];
+  $('l-fonti').innerHTML = ids.map(k => { const r = R[k]; return `<div class="ref" id="ref-${k}"><p><b>${esc(r.titolo)}</b></p>
+    <p>${esc(r.ente)}${r.anno ? `, ${esc(r.anno)}` : ''}. <a href="${esc(r.url)}">${esc(r.url)}</a></p>
+    ${r.dove ? `<p>Dove: ${esc(r.dove)}</p>` : ''}${r.valori ? `<p>Valori: ${esc(r.valori)}</p>` : ''}${r.tipo ? `<p>Natura: ${esc(r.tipo)}</p>` : ''}
+    ${r.citazione ? `<blockquote lang="en">«${esc(r.citazione)}»</blockquote>` : ''}${r.nota ? `<p>${esc(r.nota)}</p>` : ''}
+    ${r.licenza ? `<p>Licenza: ${esc(r.licenza)}</p>` : ''}${r.verificato ? '<p class="small">Verificato sul testo originale il 27/11/2026.</p>' : ''}</div>`; }).join('');
+  $('agg').textContent = data(S.aggiornato);
+  if (location.hash) { const t = document.querySelector(location.hash); if (t) t.scrollIntoView(); }
+}).catch(() => { document.querySelector('.lede').textContent = 'Non riusciamo a caricare i dati della metodologia. Ricarica la pagina.'; });
+</script>
+<script src="../../assets/frame.js" data-css="territorio" defer></script>
+</body>
+</html>

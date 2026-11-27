@@ -1,0 +1,335 @@
+{
+ "nota": "Regole di giudizio delle schede. La pagina e la Metodologia leggono da qui: nessuna soglia è scritta a mano nell'HTML. Ogni soglia rimanda a un riferimento in `riferimenti`.",
+ "aggiornato": "2026-11-27",
+ "aria": {
+  "inquinanti": [
+   {
+    "id": "no2",
+    "nome": "Biossido di azoto",
+    "sigla": "NO₂",
+    "campo": "aria_no2_2023",
+    "campo_prima": "aria_no2_2017",
+    "anno": 2023,
+    "anno_prima": 2017,
+    "soglie": {
+     "oms": 10,
+     "ue2030": 20,
+     "legge": 40
+    },
+    "cosa": "Un gas prodotto soprattutto dal traffico e dal riscaldamento."
+   },
+   {
+    "id": "pm25",
+    "nome": "Polveri sottili PM2,5",
+    "sigla": "PM2,5",
+    "campo": "aria_pm2_5_2023",
+    "campo_prima": "aria_pm2_5_2017",
+    "anno": 2023,
+    "anno_prima": 2017,
+    "soglie": {
+     "oms": 5,
+     "ue2030": 10,
+     "legge": 25
+    },
+    "cosa": "Particelle molto piccole che entrano in profondità nei polmoni."
+   },
+   {
+    "id": "pm10",
+    "nome": "Polveri sottili PM10",
+    "sigla": "PM10",
+    "campo": "aria_pm10_2023",
+    "campo_prima": "aria_pm10_2017",
+    "anno": 2023,
+    "anno_prima": 2017,
+    "soglie": {
+     "oms": 15,
+     "ue2030": 20,
+     "legge": 40
+    },
+    "cosa": "Particelle un po' più grandi, da traffico, riscaldamento e polvere."
+   }
+  ],
+  "livelli": [
+   {
+    "id": "legge",
+    "stato": "ko",
+    "breve": "Oltre il limite di legge",
+    "frase": "è oltre il limite di legge in vigore oggi"
+   },
+   {
+    "id": "ue2030",
+    "stato": "warn",
+    "breve": "Oltre il limite UE dal 2030",
+    "frase": "è entro il limite di legge di oggi, ma oltre quello che l'Unione europea chiede dal 2030"
+   },
+   {
+    "id": "oms",
+    "stato": "mid",
+    "breve": "Oltre il valore OMS",
+    "frase": "è entro i limiti di legge, di oggi e del 2030, ma oltre il valore raccomandato dall'OMS per la salute"
+   },
+   {
+    "id": "ok",
+    "stato": "ok",
+    "breve": "Entro il valore OMS",
+    "frase": "è entro il valore raccomandato dall'OMS"
+   }
+  ],
+  "regola": "Ogni mappa del modello dà una fascia di concentrazione media annua (per esempio 30–40 µg/m³). La fascia è «oltre» una soglia se il suo valore più basso la supera; è «entro» se il suo valore più alto non la supera. Le fasce delle mappe sono state disegnate dal produttore proprio su queste soglie, quindi non c'è mai una fascia a cavallo di una soglia. Il giudizio della scheda è quello dell'inquinante messo peggio.",
+  "riferimenti": [
+   "amat_modello",
+   "oms_aqg_2021",
+   "ue_2024_2881",
+   "dlgs_155_2010"
+  ]
+ },
+ "verde": {
+  "chioma_obiettivo_pct": 30,
+  "raggio_chioma_m": 300,
+  "verde_distanza_m": 300,
+  "verde_min_ha": 0.5,
+  "regola": "Due obiettivi misurabili della regola 3-30-300: almeno il 30% del suolo coperto dalla chioma degli alberi entro 300 m, e un parco, giardino o bosco di almeno 0,5 ettari entro 300 m in linea d'aria. Il terzo obiettivo (vedere 3 alberi da casa) non si può misurare con questi dati. La scheda dice quanti dei due obiettivi sono raggiunti, senza un giudizio complessivo.",
+  "riferimenti": [
+   "konijnendijk_3_30_300",
+   "oms_europa_verde_2016",
+   "tcc_2023",
+   "dusaf_2024",
+   "verde_alberi"
+  ]
+ },
+ "caldo": {
+  "regola": "Non esiste una soglia di legge o sanitaria per la temperatura del suolo. La scheda non dà un giudizio: dice in quale fascia di temperatura media del suolo cade la zona e quante zone di Milano sono più fresche o più calde.",
+  "riferimenti": [
+   "lst_media"
+  ]
+ },
+ "acqua": {
+  "regola": "Solo distanze in linea d'aria. Nessun giudizio.",
+  "riferimenti": [
+   "fontanelle",
+   "case_acqua"
+  ]
+ },
+ "muoversi": {
+  "regola": "Solo distanze in linea d'aria e appartenenza a Zone 30, aree pedonali o ZTL. Nessun giudizio.",
+  "riferimenti": [
+   "stazioni_metropolitana",
+   "stazioni_ferroviarie",
+   "piste_ciclabili",
+   "zone_30",
+   "aree_pedonali_ztl"
+  ]
+ },
+ "suolo": {
+  "regola": "Solo descrizione: uso del suolo nel 1954 e nel 2024, periodo in cui è stato costruito ciò che c'è oggi, quota di suolo consumato. Nessun giudizio.",
+  "riferimenti": [
+   "dusaf_1954",
+   "dusaf_2024",
+   "epoche",
+   "consumo_suolo_ispra"
+  ]
+ },
+ "riferimenti": {
+  "oms_aqg_2021": {
+   "breve": "OMS 2021",
+   "titolo": "WHO global air quality guidelines: particulate matter (PM2.5 and PM10), ozone, nitrogen dioxide, sulfur dioxide and carbon monoxide",
+   "ente": "Organizzazione mondiale della sanità",
+   "anno": 2021,
+   "url": "https://iris.who.int/handle/10665/345329",
+   "dove": "Tabella 0.1, p. xvii; Tabelle 3.1 (p. 78), 3.7 (p. 92), 3.16 (p. 116)",
+   "citazione": "The recommendation is an annual nitrogen dioxide AQG level of 10 µg/m3.",
+   "valori": "Media annua: NO₂ 10, PM2,5 5, PM10 15 µg/m³",
+   "tipo": "raccomandazione sanitaria, non obbligo di legge",
+   "verificato": true
+  },
+  "ue_2024_2881": {
+   "breve": "Direttiva (UE) 2024/2881",
+   "titolo": "Direttiva (UE) 2024/2881 relativa alla qualità dell'aria ambiente e per un'aria più pulita in Europa (rifusione)",
+   "ente": "Parlamento europeo e Consiglio",
+   "anno": 2024,
+   "url": "https://eur-lex.europa.eu/eli/dir/2024/2881/oj",
+   "dove": "Allegato I, Sezione 1, Tabella 1 (valori limite da raggiungere entro il 1° gennaio 2030); art. 30 (recepimento entro l'11 dicembre 2026); art. 18 (possibili proroghe al 2035 o al 2040)",
+   "valori": "Media sull'anno civile, dal 2030: NO₂ 20, PM2,5 10, PM10 20 µg/m³",
+   "tipo": "obbligo di legge dal 2030 (gli Stati possono chiedere proroghe)",
+   "nota": "Il decreto italiano di recepimento è stato approvato in esame definitivo dal Consiglio dei ministri il 5/11/2026; al 27/11/2026 non risultava pubblicato in Gazzetta Ufficiale.",
+   "verificato": true
+  },
+  "dlgs_155_2010": {
+   "breve": "D.Lgs. 155/2010",
+   "titolo": "Decreto legislativo 13 agosto 2010, n. 155 (qualità dell'aria ambiente)",
+   "ente": "Repubblica italiana",
+   "anno": 2010,
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-08-13;155",
+   "dove": "Allegato XI, paragrafo 1",
+   "valori": "Media sull'anno civile: NO₂ 40 (dal 2010), PM10 40 (dal 2005), PM2,5 25 µg/m³ (dal 2015)",
+   "tipo": "limite di legge in vigore (verificato su Normattiva il 27/11/2026)",
+   "nota": "Il valore di 20 µg/m³ per il PM2,5 («fase 2») è solo indicativo: la nota 4 dell'Allegato XI rimanda a un decreto successivo mai adottato.",
+   "verificato": true
+  },
+  "amat_modello": {
+   "breve": "AMAT per il Comune di Milano, 2017 e 2023",
+   "titolo": "Concentrazioni medie annue di NO₂, PM10 e PM2,5 (2017 e 2023), servizio PAC_122_concentrazioni_inquinanti_aria",
+   "ente": "AMAT – Agenzia Mobilità Ambiente Territorio, per il Comune di Milano (Piano Aria e Clima, azione 1.2.2)",
+   "anno": 2023,
+   "url": "https://gisportal.comune.milano.it/federated/rest/services/PAC/PAC_122_concentrazioni_inquinanti_aria/MapServer",
+   "dove": "Piano Aria e Clima, Ambito 1, Azione 1.2.2, p. 50 (delibera del Consiglio comunale n. 4 del 21/02/2022)",
+   "licenza": "non dichiarata nel servizio",
+   "nota": "Il nome del modello e la risoluzione non sono pubblicati; dalle immagini le celle risultano di circa 25 m. Le fasce di legenda del servizio sono già costruite sulle soglie OMS, UE 2030 e di legge.",
+   "verificato": true
+  },
+  "arpa": {
+   "breve": "ARPA Lombardia",
+   "titolo": "Dati sensori aria (dal 2018 e 2010–2017) e anagrafica delle stazioni",
+   "ente": "ARPA Lombardia, su dati.lombardia.it",
+   "anno": 2023,
+   "url": "https://www.dati.lombardia.it/resource/g2hp-ar79",
+   "licenza": "CC0 1.0",
+   "nota": "Medie annue calcolate da noi sui soli dati validati (stato VA); coincidono, arrotondate, con il bilancio ARPA 2023.",
+   "verificato": true
+  },
+  "konijnendijk_3_30_300": {
+   "breve": "Regola 3-30-300 (Konijnendijk 2023)",
+   "titolo": "Evidence-based guidelines for greener, healthier, more resilient neighbourhoods: Introducing the 3–30–300 rule",
+   "ente": "C. C. Konijnendijk, Journal of Forestry Research 34(3): 821–830",
+   "anno": 2023,
+   "url": "https://doi.org/10.1007/s11676-022-01523-z",
+   "citazione": "at the neighbourhood level, a 30% canopy cover should be a minimum … every citizen should have a large public green space within 300 m",
+   "tipo": "regola pratica proposta dalla ricerca, non norma",
+   "nota": "Le prove sui benefici per la salute sono soprattutto osservazionali (revisione sistematica: Lee et al., British Medical Bulletin 2026, doi:10.1093/bmb/ldag016). L'autore stesso scrive che il numero «3» non ha basi scientifiche specifiche.",
+   "verificato": true
+  },
+  "oms_europa_verde_2016": {
+   "breve": "OMS Europa 2016–2017",
+   "titolo": "Urban green spaces and health. A review of evidence (2016); Urban green spaces: a brief for action (2017)",
+   "ente": "Organizzazione mondiale della sanità, Ufficio regionale per l'Europa",
+   "anno": 2017,
+   "url": "https://iris.who.int/handle/10665/344116",
+   "dove": "Brief 2017, p. 11; Review 2016, pp. 36 e 39",
+   "citazione": "urban residents should be able to access public green spaces of at least 0.5–1 hectare within 300 metres' linear distance (around 5 minutes' walk) of their homes",
+   "nota": "La stessa review avverte che non c'è consenso sulla distanza dal verde legata a benefici per la salute (p. 32).",
+   "verificato": true
+  },
+  "tcc_2023": {
+   "breve": "Copertura arborea 2023 (Google EIE, Comune di Milano)",
+   "titolo": "Copertura arborea (TCC) 2023, Google Environmental Insights Explorer",
+   "ente": "Comune di Milano (Piano Aria e Clima)",
+   "anno": 2023,
+   "url": "https://gisportal.comune.milano.it/federated/rest/services/PAC/4__Copertura_Arborea__TCC__2023__Google_EIE/MapServer",
+   "licenza": "non dichiarata"
+  },
+  "dusaf_2024": {
+   "breve": "DUSAF 2024 (Regione Lombardia)",
+   "titolo": "Uso e copertura del suolo 2024 (DUSAF 8.0)",
+   "ente": "Regione Lombardia",
+   "anno": 2024,
+   "url": "https://www.cartografia.servizirl.it/arcgis1/rest/services/territorio/dusaf8/MapServer",
+   "licenza": "CC BY 4.0"
+  },
+  "dusaf_1954": {
+   "breve": "DUSAF 1954 (Regione Lombardia)",
+   "titolo": "Uso e copertura del suolo storico 1954",
+   "ente": "Regione Lombardia",
+   "anno": 1954,
+   "url": "https://www.cartografia.servizirl.it/arcgis1/rest/services/territorio/dusafGAI_UW/MapServer",
+   "licenza": "CC BY 4.0"
+  },
+  "verde_alberi": {
+   "breve": "Censimento del verde (Comune di Milano)",
+   "titolo": "Alberi del censimento del verde comunale",
+   "ente": "Comune di Milano",
+   "anno": "scaricato il 14/10/2026",
+   "url": "https://gisportal.comune.milano.it/federated/rest/services/D_Verde_ambiente/Verde_Realtime/MapServer",
+   "licenza": "non dichiarata"
+  },
+  "lst_media": {
+   "breve": "Temperatura media del suolo (Comune di Milano, 2017)",
+   "titolo": "Average Land Surface Temperature Milan",
+   "ente": "Comune di Milano",
+   "anno": 2017,
+   "url": "https://gisportal.comune.milano.it/federated/rest/services/Fonte_Ext/Average_Land_Surface_Temperature_Milan/MapServer",
+   "licenza": "non dichiarata (i termini d'uso rimandano a un PDF non più raggiungibile)",
+   "nota": "I metadati dicono «temperatura media del suolo», «dato statico», «anno di pubblicazione 2017», senza indicare periodo di misura, stagione o sensore. I valori sono per poligono dell'Urban Atlas europeo."
+  },
+  "fontanelle": {
+   "breve": "Fontanelle (MM, Comune di Milano)",
+   "titolo": "Fontanelle",
+   "ente": "MM spa per il Comune di Milano",
+   "anno": "non dichiarato",
+   "url": "https://gisportal.comune.milano.it/federated/rest/services/MM/Fontanelle/MapServer",
+   "licenza": "non dichiarata"
+  },
+  "case_acqua": {
+   "breve": "Case dell'acqua (MM, Comune di Milano)",
+   "titolo": "Case dell'acqua",
+   "ente": "MM spa per il Comune di Milano",
+   "anno": "non dichiarato",
+   "url": "https://gisportal.comune.milano.it/federated/rest/services/MM/Fontanelle/MapServer",
+   "licenza": "non dichiarata"
+  },
+  "stazioni_metropolitana": {
+   "breve": "Stazioni metro (Regione Lombardia, 2024)",
+   "titolo": "Infrastrutture per la mobilità: stazioni della metropolitana",
+   "ente": "Regione Lombardia",
+   "anno": 2024,
+   "url": "https://www.cartografia.servizirl.it/expo/rest/services/gpt/infrastrutture_mobilita/MapServer",
+   "licenza": "non dichiarata nella scheda RNDT"
+  },
+  "stazioni_ferroviarie": {
+   "breve": "Stazioni ferroviarie (Regione Lombardia, 2024)",
+   "titolo": "Infrastrutture per la mobilità: stazioni ferroviarie",
+   "ente": "Regione Lombardia",
+   "anno": 2024,
+   "url": "https://www.cartografia.servizirl.it/expo/rest/services/gpt/infrastrutture_mobilita/MapServer",
+   "licenza": "non dichiarata nella scheda RNDT"
+  },
+  "piste_ciclabili": {
+   "breve": "Piste ciclabili (Comune di Milano, 2023)",
+   "titolo": "Piste ciclabili",
+   "ente": "Comune di Milano",
+   "anno": 2023,
+   "url": "https://gisportal.comune.milano.it/federated/rest/services/D_Mobilita/Piste_ciclabili/MapServer",
+   "licenza": "CC BY 4.0"
+  },
+  "zone_30": {
+   "breve": "Zone 30 (Comune di Milano)",
+   "titolo": "Zone 30",
+   "ente": "Comune di Milano",
+   "anno": "non dichiarato",
+   "url": "https://gisportal.comune.milano.it/federated/rest/services/D_Mobilita/Zone30_AreePedonali_ZTL/MapServer",
+   "licenza": "non dichiarata"
+  },
+  "aree_pedonali_ztl": {
+   "breve": "Aree pedonali, ZTL, Area B e C (Comune di Milano)",
+   "titolo": "Aree pedonali e ZTL",
+   "ente": "Comune di Milano",
+   "anno": "non dichiarato",
+   "url": "https://gisportal.comune.milano.it/federated/rest/services/D_Mobilita/Zone30_AreePedonali_ZTL/MapServer",
+   "licenza": "non dichiarata",
+   "nota": "Usiamo le classi AP (area pedonale), ZTL, AREA_B e AREA_C. Le classi DA e DT non hanno una descrizione nei dati e non le usiamo."
+  },
+  "epoche": {
+   "breve": "Milano dall'alto 1954 → 2024 (RELATA Lab)",
+   "titolo": "Epoca di costruzione, dalla demo milano-evoluzione",
+   "ente": "RELATA Lab su dati DUSAF di Regione Lombardia",
+   "anno": 2024,
+   "url": "../milano-evoluzione/",
+   "licenza": "dati di partenza CC BY 4.0"
+  },
+  "consumo_suolo_ispra": {
+   "breve": "Consumo di suolo ISPRA (10 m)",
+   "titolo": "Carta nazionale del consumo di suolo",
+   "ente": "ISPRA – Sistema nazionale per la protezione dell'ambiente",
+   "anno": 2023,
+   "url": "http://sgi2.isprambiente.it/arcgis/rest/services/Consumo_di_suolo/consumo_di_suolo_2019_10m/MapServer",
+   "licenza": "CC BY 4.0"
+  },
+  "nil": {
+   "breve": "Nuclei d'identità locale (Comune di Milano, PGT 2030)",
+   "titolo": "Nuclei di Identità Locale (NIL)",
+   "ente": "Comune di Milano",
+   "anno": 2020,
+   "url": "https://dati.comune.milano.it/",
+   "licenza": "CC BY 4.0"
+  }
+ }
+}

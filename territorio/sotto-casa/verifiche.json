@@ -1,0 +1,258 @@
+{
+ "generato": "2026-11-27",
+ "centraline": [
+  {
+   "stazione": "Milano Pascal Città Studi",
+   "inquinante": "NO2",
+   "anno": 2023,
+   "misurata": 28.0,
+   "copertura_pct": 97.5,
+   "classe_modello": "30 - 40 Direttiva EU vigente",
+   "esito": "sotto",
+   "fonte": "https://www.dati.lombardia.it/resource/g2hp-ar79.json?%24select=avg%28valore%29%2Ccount%28%2A%29&%24where=idsensore%3D%2710279%27+and+stato%3D%27VA%27+and+data+between+%272023-01-01T00%3A00%3A00%27+and+%272023-12-31T23%3A59%3A59%27"
+  },
+  {
+   "stazione": "Milano Verziere",
+   "inquinante": "NO2",
+   "anno": 2023,
+   "misurata": 31.9,
+   "copertura_pct": 99.9,
+   "classe_modello": "30 - 40 Direttiva EU vigente",
+   "esito": "dentro",
+   "fonte": "https://www.dati.lombardia.it/resource/g2hp-ar79.json?%24select=avg%28valore%29%2Ccount%28%2A%29&%24where=idsensore%3D%275531%27+and+stato%3D%27VA%27+and+data+between+%272023-01-01T00%3A00%3A00%27+and+%272023-12-31T23%3A59%3A59%27"
+  },
+  {
+   "stazione": "Milano v.Liguria",
+   "inquinante": "NO2",
+   "anno": 2023,
+   "misurata": 37.6,
+   "copertura_pct": 96.6,
+   "classe_modello": "30 - 40 Direttiva EU vigente",
+   "esito": "dentro",
+   "fonte": "https://www.dati.lombardia.it/resource/g2hp-ar79.json?%24select=avg%28valore%29%2Ccount%28%2A%29&%24where=idsensore%3D%275542%27+and+stato%3D%27VA%27+and+data+between+%272023-01-01T00%3A00%3A00%27+and+%272023-12-31T23%3A59%3A59%27"
+  },
+  {
+   "stazione": "Milano v.Marche",
+   "inquinante": "NO2",
+   "anno": 2023,
+   "misurata": 43.8,
+   "copertura_pct": 92.8,
+   "classe_modello": "40 - 80",
+   "esito": "dentro",
+   "fonte": "https://www.dati.lombardia.it/resource/g2hp-ar79.json?%24select=avg%28valore%29%2Ccount%28%2A%29&%24where=idsensore%3D%275504%27+and+stato%3D%27VA%27+and+data+between+%272023-01-01T00%3A00%3A00%27+and+%272023-12-31T23%3A59%3A59%27"
+  },
+  {
+   "stazione": "Milano v.Senato",
+   "inquinante": "NO2",
+   "anno": 2023,
+   "misurata": 34.8,
+   "copertura_pct": 96.8,
+   "classe_modello": "30 - 40 Direttiva EU vigente",
+   "esito": "dentro",
+   "fonte": "https://www.dati.lombardia.it/resource/g2hp-ar79.json?%24select=avg%28valore%29%2Ccount%28%2A%29&%24where=idsensore%3D%275551%27+and+stato%3D%27VA%27+and+data+between+%272023-01-01T00%3A00%3A00%27+and+%272023-12-31T23%3A59%3A59%27"
+  },
+  {
+   "stazione": "Milano Pascal Città Studi",
+   "inquinante": "PM10",
+   "anno": 2023,
+   "misurata": 26.6,
+   "copertura_pct": 98.1,
+   "classe_modello": "20.1 - 30",
+   "esito": "dentro",
+   "fonte": "https://www.dati.lombardia.it/resource/g2hp-ar79.json?%24select=avg%28valore%29%2Ccount%28%2A%29&%24where=idsensore%3D%2710273%27+and+stato%3D%27VA%27+and+data+between+%272023-01-01T00%3A00%3A00%27+and+%272023-12-31T23%3A59%3A59%27"
+  },
+  {
+   "stazione": "Milano Verziere",
+   "inquinante": "PM10",
+   "anno": 2023,
+   "misurata": 23.4,
+   "copertura_pct": 97.8,
+   "classe_modello": "20.1 - 30",
+   "esito": "dentro",
+   "fonte": "https://www.dati.lombardia.it/resource/g2hp-ar79.json?%24select=avg%28valore%29%2Ccount%28%2A%29&%24where=idsensore%3D%276956%27+and+stato%3D%27VA%27+and+data+between+%272023-01-01T00%3A00%3A00%27+and+%272023-12-31T23%3A59%3A59%27"
+  },
+  {
+   "stazione": "Milano v.Marche",
+   "inquinante": "PM10",
+   "anno": 2023,
+   "misurata": 30.0,
+   "copertura_pct": 97.8,
+   "classe_modello": "30.1 - 40 Direttiva EU vigente",
+   "esito": "dentro",
+   "fonte": "https://www.dati.lombardia.it/resource/g2hp-ar79.json?%24select=avg%28valore%29%2Ccount%28%2A%29&%24where=idsensore%3D%2720429%27+and+stato%3D%27VA%27+and+data+between+%272023-01-01T00%3A00%3A00%27+and+%272023-12-31T23%3A59%3A59%27"
+  },
+  {
+   "stazione": "Milano v.Senato",
+   "inquinante": "PM10",
+   "anno": 2023,
+   "misurata": 31.7,
+   "copertura_pct": 94.8,
+   "classe_modello": "20.1 - 30",
+   "esito": "sopra",
+   "fonte": "https://www.dati.lombardia.it/resource/g2hp-ar79.json?%24select=avg%28valore%29%2Ccount%28%2A%29&%24where=idsensore%3D%2710320%27+and+stato%3D%27VA%27+and+data+between+%272023-01-01T00%3A00%3A00%27+and+%272023-12-31T23%3A59%3A59%27"
+  },
+  {
+   "stazione": "Milano Pascal Città Studi",
+   "inquinante": "PM2.5",
+   "anno": 2023,
+   "misurata": 16.0,
+   "copertura_pct": 98.1,
+   "classe_modello": "20.1 - 25 Direttiva EU vigente",
+   "esito": "sotto",
+   "fonte": "https://www.dati.lombardia.it/resource/g2hp-ar79.json?%24select=avg%28valore%29%2Ccount%28%2A%29&%24where=idsensore%3D%2710283%27+and+stato%3D%27VA%27+and+data+between+%272023-01-01T00%3A00%3A00%27+and+%272023-12-31T23%3A59%3A59%27"
+  },
+  {
+   "stazione": "Milano v.Marche",
+   "inquinante": "PM2.5",
+   "anno": 2023,
+   "misurata": 18.2,
+   "copertura_pct": 97.5,
+   "classe_modello": "20.1 - 25 Direttiva EU vigente",
+   "esito": "sotto",
+   "fonte": "https://www.dati.lombardia.it/resource/g2hp-ar79.json?%24select=avg%28valore%29%2Ccount%28%2A%29&%24where=idsensore%3D%2720529%27+and+stato%3D%27VA%27+and+data+between+%272023-01-01T00%3A00%3A00%27+and+%272023-12-31T23%3A59%3A59%27"
+  },
+  {
+   "stazione": "Milano v.Senato",
+   "inquinante": "PM2.5",
+   "anno": 2023,
+   "misurata": 21.2,
+   "copertura_pct": 93.7,
+   "classe_modello": "20.1 - 25 Direttiva EU vigente",
+   "esito": "dentro",
+   "fonte": "https://www.dati.lombardia.it/resource/g2hp-ar79.json?%24select=avg%28valore%29%2Ccount%28%2A%29&%24where=idsensore%3D%2717122%27+and+stato%3D%27VA%27+and+data+between+%272023-01-01T00%3A00%3A00%27+and+%272023-12-31T23%3A59%3A59%27"
+  },
+  {
+   "stazione": "Milano Pascal Città Studi",
+   "inquinante": "NO2",
+   "anno": 2017,
+   "misurata": 44.5,
+   "copertura_pct": 95.1,
+   "classe_modello": "40 - 80",
+   "esito": "dentro",
+   "fonte": "https://www.dati.lombardia.it/resource/nr8w-tj77.json?%24select=avg%28valore%29%2Ccount%28%2A%29&%24where=idsensore%3D%2710279%27+and+stato%3D%27VA%27+and+data+between+%272017-01-01T00%3A00%3A00%27+and+%272017-12-31T23%3A59%3A59%27"
+  },
+  {
+   "stazione": "Milano Verziere",
+   "inquinante": "NO2",
+   "anno": 2017,
+   "misurata": 48.1,
+   "copertura_pct": 97.6,
+   "classe_modello": "40 - 80",
+   "esito": "dentro",
+   "fonte": "https://www.dati.lombardia.it/resource/nr8w-tj77.json?%24select=avg%28valore%29%2Ccount%28%2A%29&%24where=idsensore%3D%275531%27+and+stato%3D%27VA%27+and+data+between+%272017-01-01T00%3A00%3A00%27+and+%272017-12-31T23%3A59%3A59%27"
+  },
+  {
+   "stazione": "Milano v.Liguria",
+   "inquinante": "NO2",
+   "anno": 2017,
+   "misurata": 55.9,
+   "copertura_pct": 91.4,
+   "classe_modello": "40 - 80",
+   "esito": "dentro",
+   "fonte": "https://www.dati.lombardia.it/resource/nr8w-tj77.json?%24select=avg%28valore%29%2Ccount%28%2A%29&%24where=idsensore%3D%275542%27+and+stato%3D%27VA%27+and+data+between+%272017-01-01T00%3A00%3A00%27+and+%272017-12-31T23%3A59%3A59%27"
+  },
+  {
+   "stazione": "Milano v.Marche",
+   "inquinante": "NO2",
+   "anno": 2017,
+   "misurata": 64.4,
+   "copertura_pct": 95.0,
+   "classe_modello": "40 - 80",
+   "esito": "dentro",
+   "fonte": "https://www.dati.lombardia.it/resource/nr8w-tj77.json?%24select=avg%28valore%29%2Ccount%28%2A%29&%24where=idsensore%3D%275504%27+and+stato%3D%27VA%27+and+data+between+%272017-01-01T00%3A00%3A00%27+and+%272017-12-31T23%3A59%3A59%27"
+  },
+  {
+   "stazione": "Milano v.Senato",
+   "inquinante": "NO2",
+   "anno": 2017,
+   "misurata": 54.1,
+   "copertura_pct": 97.7,
+   "classe_modello": "40 - 80",
+   "esito": "dentro",
+   "fonte": "https://www.dati.lombardia.it/resource/nr8w-tj77.json?%24select=avg%28valore%29%2Ccount%28%2A%29&%24where=idsensore%3D%275551%27+and+stato%3D%27VA%27+and+data+between+%272017-01-01T00%3A00%3A00%27+and+%272017-12-31T23%3A59%3A59%27"
+  },
+  {
+   "stazione": "Milano Pascal Città Studi",
+   "inquinante": "PM10",
+   "anno": 2017,
+   "misurata": 40.4,
+   "copertura_pct": 90.4,
+   "classe_modello": "30.1 - 40 Direttiva EU vigente",
+   "esito": "dentro",
+   "fonte": "https://www.dati.lombardia.it/resource/nr8w-tj77.json?%24select=avg%28valore%29%2Ccount%28%2A%29&%24where=idsensore%3D%2710273%27+and+stato%3D%27VA%27+and+data+between+%272017-01-01T00%3A00%3A00%27+and+%272017-12-31T23%3A59%3A59%27"
+  },
+  {
+   "stazione": "Milano Verziere",
+   "inquinante": "PM10",
+   "anno": 2017,
+   "misurata": 38.5,
+   "copertura_pct": 97.3,
+   "classe_modello": "30.1 - 40 Direttiva EU vigente",
+   "esito": "dentro",
+   "fonte": "https://www.dati.lombardia.it/resource/nr8w-tj77.json?%24select=avg%28valore%29%2Ccount%28%2A%29&%24where=idsensore%3D%276956%27+and+stato%3D%27VA%27+and+data+between+%272017-01-01T00%3A00%3A00%27+and+%272017-12-31T23%3A59%3A59%27"
+  },
+  {
+   "stazione": "Milano v.Senato",
+   "inquinante": "PM10",
+   "anno": 2017,
+   "misurata": 40.4,
+   "copertura_pct": 97.5,
+   "classe_modello": "30.1 - 40 Direttiva EU vigente",
+   "esito": "dentro",
+   "fonte": "https://www.dati.lombardia.it/resource/nr8w-tj77.json?%24select=avg%28valore%29%2Ccount%28%2A%29&%24where=idsensore%3D%2710320%27+and+stato%3D%27VA%27+and+data+between+%272017-01-01T00%3A00%3A00%27+and+%272017-12-31T23%3A59%3A59%27"
+  },
+  {
+   "stazione": "Milano Pascal Città Studi",
+   "inquinante": "PM2.5",
+   "anno": 2017,
+   "misurata": 29.4,
+   "copertura_pct": 89.6,
+   "classe_modello": "25.1 - 35",
+   "esito": "dentro",
+   "fonte": "https://www.dati.lombardia.it/resource/nr8w-tj77.json?%24select=avg%28valore%29%2Ccount%28%2A%29&%24where=idsensore%3D%2710283%27+and+stato%3D%27VA%27+and+data+between+%272017-01-01T00%3A00%3A00%27+and+%272017-12-31T23%3A59%3A59%27"
+  },
+  {
+   "stazione": "Milano v.Senato",
+   "inquinante": "PM2.5",
+   "anno": 2017,
+   "misurata": 26.7,
+   "copertura_pct": 95.9,
+   "classe_modello": "25.1 - 35",
+   "esito": "dentro",
+   "fonte": "https://www.dati.lombardia.it/resource/nr8w-tj77.json?%24select=avg%28valore%29%2Ccount%28%2A%29&%24where=idsensore%3D%2717122%27+and+stato%3D%27VA%27+and+data+between+%272017-01-01T00%3A00%3A00%27+and+%272017-12-31T23%3A59%3A59%27"
+  }
+ ],
+ "superficie_comune_ha": {
+  "griglia": 18174,
+  "milano_evoluzione": 18197.8
+ },
+ "pixel_non_esatti": {
+  "aria_no2_2023": 0.0,
+  "aria_no2_2017": 0.0,
+  "aria_pm2_5_2023": 0.0,
+  "aria_pm2_5_2017": 0.0,
+  "aria_pm10_2023": 0.0,
+  "aria_pm10_2017": 0.0
+ },
+ "aree_verdi": {
+  "min_0_5ha": 976,
+  "min_1ha": 648,
+  "classi_dusaf": [
+   "1411 - Parchi e giardini",
+   "31111 - Boschi di latifoglie a densità media e alta gov. ceduo",
+   "31112 - Boschi di latifoglie a densità media e alta gov. fustaia",
+   "31121 - Boschi di latifoglie a densità bassa gov. ceduo",
+   "3113 - Formazioni ripariali",
+   "3121 - Boschi conifere a densità media e alta",
+   "31321 - Boschi misti a densità bassa gov. ceduo",
+   "314 - Rimoboschimenti recenti"
+  ]
+ },
+ "ztl_classi_escluse": [
+  "DA",
+  "DT"
+ ],
+ "data_scarico_strati": [
+  "2026-10-14"
+ ]
+}
