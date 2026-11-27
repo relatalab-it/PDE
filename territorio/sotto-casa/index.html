@@ -206,7 +206,7 @@ const percentile = (campo, v) => { const p = D.F[campo].milano.percentili; let k
 const pct = x => `${fmt(Math.round(x * 100))}%`;
 const RIF = id => D.soglie.riferimenti[id] || {};
 const fonteBreve = ids => ids.map(id => RIF(id).breve).filter(Boolean).join(' · ');
-const tecnica = (vista, strati, v) => `../planet-intelligence/#/${vista}?s=${strati.join(',')}&z=6&c=${Math.round(v._x)},${Math.round(v._y)}`;
+const tecnica = (vista, strati, v) => `../planet-intelligence/#/${vista}?s=${strati.map(s => D.g.mappa_tecnica[s] || s).join(',')}&z=6&c=${Math.round(v._x)},${Math.round(v._y)}`;
 const chip = (stato, testo) => `<span class="chip ${stato}"><span aria-hidden="true">${{ ok: '✓', mid: '◐', warn: '!', ko: '✕', neutral: '↔' }[stato]}</span>${esc(testo)}</span>`;
 
 function schedaAria(v) {
