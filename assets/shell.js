@@ -250,3 +250,33 @@ function initShell(cfg) {
   window._reRenderShell = function() { if (_shellCfg) _renderShell(_shellCfg); };
   _renderShell(cfg);
 }
+
+// ── ANNI SULL'ASSE X DEI GRAFICI chart.xkcd ─────────────────────────────────
+// chart.xkcd formatta i valori dell'asse x con il separatore delle migliaia: un anno diventa «2,010».
+// Sull'asse orizzontale (tacche tutte alla stessa altezza) si toglie la virgola alle etichette che sono anni (1800–2100);
+// le tacche a frazione d'anno («2,023.5») restano senza etichetta.
+// Le etichette dell'asse verticale non si toccano.
+(function () {
+  var ANNO = /^(\d),(\d{3})(?:\.(\d+))?$/;
+  function pos(g) {
+    var m = /translate\(\s*([-\d.e]+)[ ,]+([-\d.e]+)\s*\)/.exec(g.getAttribute('transform') || '');
+    return m ? [parseFloat(m[1]), parseFloat(m[2])] : null;
+  }
+  function correggi() {
+    var assi = new Set();
+    document.querySelectorAll('svg g.tick').forEach(function (g) { if (g.parentNode) assi.add(g.parentNode); });
+    assi.forEach(function (asse) {
+      var tacche = Array.prototype.filter.call(asse.children, function (c) { return c.classList && c.classList.contains('tick'); });
+      var p = tacche.map(pos);
+      if (tacche.length < 2 || p.some(function (q) { return !q || q[1] !== p[0][1]; })) return;   // non è un asse orizzontale
+      tacche.forEach(function (g) {
+        var t = g.querySelector('text'), m = t && ANNO.exec(t.textContent.trim());
+        if (m && +(m[1] + m[2]) >= 1800 && +(m[1] + m[2]) <= 2100) t.textContent = m[3] && +m[3] ? '' : m[1] + m[2];
+      });
+    });
+  }
+  var attesa = 0;
+  function pianifica() { if (!attesa) attesa = requestAnimationFrame(function () { attesa = 0; correggi(); }); }
+  function avvia() { correggi(); new MutationObserver(pianifica).observe(document.body, { childList: true, subtree: true }); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', avvia); else avvia();
+})();
