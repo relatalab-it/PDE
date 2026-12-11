@@ -32,10 +32,12 @@
   .oss-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: .75rem 1.5rem; }
   .oss-list a { color: var(--n-primary); font-weight: 600; }
   .oss-list span { color: var(--n-slate); font-size: .9rem; }
-  .flow-card { max-width: 520px; }
-  .flow-card .q { font-family: var(--n-font-display); font-weight: 700; color: var(--n-navy); font-size: 1.05rem; line-height: 1.35; margin: .5rem 0 1rem; }
-  .flow-card .src { display: flex; align-items: center; gap: .6rem; padding: .55rem .8rem; border-radius: 10px; background: var(--n-bg-alt); color: var(--n-navy); font-size: .88rem; font-weight: 500; margin-bottom: .5rem; }
-  .flow-card .src i { color: var(--n-primary); }
+  .hero-phone { max-width: 330px; }
+  .phone-demo { display: block; border-radius: 28px; padding: 8px; background: var(--n-navy); box-shadow: var(--n-shadow-lg); }
+  .phone-demo video { display: block; width: 100%; height: auto; aspect-ratio: 660 / 1194; border-radius: 21px; background: #f7f9fc; }
+  .hero-phone .badge-1 { top: 3rem; left: -6.5rem; }
+  .hero-phone .badge-2 { bottom: 4rem; right: -6.5rem; }
+  @media (max-width: 575.98px) { .hero-phone { max-width: 300px; } }
   .glossary { font-size: .88rem; color: var(--n-slate); }
   .footer-nexora a.inline { display: inline; margin: 0; font-size: inherit; color: #fff; }
   .skip-link { position: absolute; left: -999px; top: 0; background: #fff; color: var(--n-navy); padding: .5rem 1rem; z-index: 2000; }
@@ -80,18 +82,12 @@
           </div>
         </div>
         <div class="col-lg-6">
-          <div class="hero-visual position-relative mx-auto flow-card">
-            <div class="hero-mock-card">
-              <div class="d-flex justify-content-between align-items-center mb-2">
-                <span class="badge-soft">Domanda</span>
-                <span class="badge-soft">Esempio</span>
-              </div>
-              <p class="q">Come sono cambiati gli incidenti stradali a Genova?</p>
-              <div class="src"><i class="bi bi-database"></i>Statistiche ISTAT</div>
-              <div class="src"><i class="bi bi-building"></i>Dati aperti del Comune di Genova</div>
-              <div class="src"><i class="bi bi-signpost-split"></i>Dati del Ministero delle infrastrutture e dei trasporti</div>
-              <div class="src mb-0"><i class="bi bi-file-earmark-check"></i>Report con interrogazioni e fonti consultabili</div>
-            </div>
+          <div class="hero-visual position-relative mx-auto hero-phone">
+            <a class="phone-demo" href="territorio/sotto-casa/" aria-label="Apri la dimostrazione Sotto casa: com’è la zona intorno a un indirizzo di Milano">
+              <video id="hero-video" autoplay muted loop playsinline preload="auto" poster="assets/landing/sotto-casa-demo-poster.webp" aria-hidden="true">
+                <source src="assets/landing/sotto-casa-demo.mp4" type="video/mp4">
+              </video>
+            </a>
             <div class="hero-float-badge badge-1 d-none d-sm-flex">
               <div class="icon-box icon-box-success" style="width:36px;height:36px;border-radius:10px;font-size:1.1rem;"><i class="bi bi-link-45deg"></i></div>
               <div>Tracciabile<br><small class="text-slate fw-normal">fino alla fonte</small></div>
@@ -420,6 +416,11 @@
     var nStrati = function (d) { return d.strati && d.strati.length; };
     load('reports.json', nReports, setChip('chip-reports', 'report'));
     load('territorio/planet-intelligence/strati.json', nStrati, setChip('chip-strati', 'strati geografici'));
+    // Chi ha chiesto al sistema di ridurre le animazioni vede solo l'immagine ferma del video.
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      var v = document.getElementById('hero-video');
+      if (v) { v.removeAttribute('autoplay'); v.pause(); }
+    }
   </script>
 </body>
 </html>
